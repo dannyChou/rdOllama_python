@@ -1,0 +1,19 @@
+[
+    {
+        "name": "Mengbert",
+        "age": 25,
+        "social": {
+            "instagram": "mengbert_music",
+            "youtube": "@Mengbert"
+        }
+    },
+    {
+        "username": "Weibert",
+        "email": "weibertweiberson@gmail.com",
+        "social": {
+            "website": "https://weitsung50110.github.io/",
+            "youtube": "@weibert",
+            "instagram": "weibert_coding"
+        }
+    }
+]
